@@ -48,6 +48,8 @@ h2{font-size:1.38rem;letter-spacing:-.02em;font-weight:640;margin:0 0 18px;line-
 @media(max-width:540px){.skill-list{grid-template-columns:1fr;gap:2px}.skill-list dd+dt{margin-top:10px}}
 .date{font-size:.88rem;color:var(--muted);white-space:nowrap;text-align:right}
 footer{max-width:var(--max);padding:24px 28px 36px;margin:auto;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
+footer{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 16px}
+.footer-status{font-size:.76rem;color:#7b8795;margin-left:auto;text-align:right}
 @media(max-width:690px){.nav{padding:16px 20px;align-items:flex-start;flex-direction:column;gap:9px}nav{gap:12px 16px}nav a{font-size:.81rem}main{padding:0 20px}.hero{padding:36px 0;grid-template-columns:minmax(0,1fr) 112px;gap:20px;align-items:start}.portrait{width:112px}.intro{margin:17px 0}.record{gap:3px 16px}.date{font-size:.79rem}footer{padding-left:20px;padding-right:20px}}
 @media(max-width:540px){.hero{grid-template-columns:1fr}.portrait{grid-row:1;width:110px}.record{grid-template-columns:1fr}.date{text-align:left}.links{gap:7px 10px}.sep{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -100,6 +102,6 @@ footer{max-width:var(--max);padding:24px 28px 36px;margin:auto;color:var(--muted
 </dl>
 </section>
 </main>
-<footer>© 2026 Myeong Seok Kang</footer>
+<footer><span>© 2026 Myeong Seok Kang</span><span class="footer-status">This site is under development and subject to change.</span></footer>
 </body>
 </html>
