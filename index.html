@@ -1,12 +1,90 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Myeong Seok Kang</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Academic homepage of Myeong Seok Kang, interested in supply chain management, decision-making under uncertainty, and operations research.">
+<title>Myeong Seok Kang</title>
+<style>
+:root{--ink:#1f2937;--muted:#64748b;--accent:#23517b;--line:#e3e7ed;--paper:#fff;--max:960px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:5px;border-radius:2px}
+header{border-bottom:1px solid var(--line)}
+.nav{max-width:var(--max);margin:auto;padding:20px 28px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{font-weight:650;color:var(--ink);letter-spacing:-.015em;white-space:nowrap}
+nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+nav a{font-size:.88rem;color:#536174;font-weight:500}
+main{max-width:var(--max);padding:0 28px;margin:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:52px;align-items:center;padding:58px 0 46px}
+h1{margin:0 0 10px;font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.15;letter-spacing:-.045em;font-weight:650}
+.affiliation{margin:0;color:var(--muted);line-height:1.6}
+.affiliation strong{font-weight:600;color:#38495b}
+.intro{margin:23px 0 20px;max-width:620px}
+.links{display:flex;flex-wrap:wrap;gap:9px 17px;font-size:.91rem;align-items:center}
+.links a{font-weight:550}
+.sep{color:#b9c2cf}
+.portrait{width:190px;aspect-ratio:1000/1370;position:relative;overflow:hidden;background:#f1f4f7;border:1px solid var(--line);border-radius:4px;display:grid;place-items:center}
+.portrait-placeholder{color:#a4b1bf;font-size:2.1rem;letter-spacing:-.06em;font-weight:550}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+section{padding:34px 0;border-top:1px solid var(--line)}
+h2{font-size:1.38rem;letter-spacing:-.02em;font-weight:640;margin:0 0 18px;line-height:1.3}
+.interests{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.interests li{padding:7px 13px;background:#f4f6f8;border-radius:3px;color:#3f5164;font-size:.93rem}
+.pub-title{display:block;font-size:1.04rem;font-weight:620;line-height:1.55;max-width:800px}
+.details{color:var(--muted);font-size:.95rem;margin:5px 0}
+.pub-links{display:flex;gap:16px;font-size:.9rem;margin:10px 0 0}
+.record{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 30px;align-items:start;padding:10px 0}
+.record+.record{margin-top:10px}
+.record h3{font-size:1rem;font-weight:620;margin:0}
+.record p{margin:2px 0;color:var(--muted);font-size:.95rem}
+.date{font-size:.88rem;color:var(--muted);white-space:nowrap;text-align:right}
+footer{max-width:var(--max);padding:24px 28px 36px;margin:auto;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
+@media(max-width:690px){.nav{padding:16px 20px;align-items:flex-start;flex-direction:column;gap:9px}nav{gap:12px 16px}nav a{font-size:.81rem}main{padding:0 20px}.hero{padding:36px 0;grid-template-columns:minmax(0,1fr) 112px;gap:20px;align-items:start}.portrait{width:112px}.intro{margin:17px 0}.record{gap:3px 16px}.date{font-size:.79rem}footer{padding-left:20px;padding-right:20px}}
+@media(max-width:420px){.hero{grid-template-columns:1fr}.portrait{grid-row:1;width:110px}.record{grid-template-columns:1fr}.date{text-align:left}.links{gap:7px 10px}.sep{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-    <h1>Myeong Seok Kang</h1>
-    <p>Welcome to my academic website.</p>
+<header><div class="nav"><a class="brand" href="#top">Myeong Seok Kang</a><nav aria-label="Main navigation">
+<a href="#research">Research Interests</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#funding">Funding</a>
+</nav></div></header>
+<main id="top">
+<div class="hero">
+<div>
+<h1>Myeong Seok Kang</h1>
+<p class="affiliation"><strong>Incoming M.S. Student</strong><br>Operations Strategy &amp; Management Science<br>KAIST College of Business</p>
+<p class="intro">My research interests lie in supply chain management, decision-making under uncertainty, and operations research.</p>
+<div class="links">
+<a href="mailto:ms.kang@kaist.ac.kr">Email</a><span class="sep" aria-hidden="true">·</span>
+<a href="https://scholar.google.co.kr/citations?user=pTC44h0AAAAJ">Google Scholar</a><span class="sep" aria-hidden="true">·</span>
+<a href="https://orcid.org/0009-0001-5027-6617">ORCID</a><span class="sep" aria-hidden="true">·</span>
+<a href="https://github.com/myeongseok-kang">GitHub</a>
+</div>
+</div>
+<div class="portrait"><span class="portrait-placeholder" aria-hidden="true">MSK</span><img src="profile.webp" alt="Portrait of Myeong Seok Kang" onerror="this.hidden=true"></div>
+</div>
+<section id="research"><h2>Research Interests</h2>
+<ul class="interests"><li>Supply Chain Management</li><li>Decision-Making under Uncertainty</li><li>Operations Research</li></ul>
+</section>
+<section id="publications"><h2>Publications</h2>
+<article><a class="pub-title" href="https://doi.org/10.1007/s10479-026-07493-3">Strategic supply chain network design for a semiconductor integrated device manufacturer under tariff uncertainty: a scenario-based two-stage stochastic programming approach</a>
+<p class="details"><strong>Myeong Seok Kang</strong>, Chul Hun Choi</p>
+<p class="details"><em>Annals of Operations Research</em>, 2026.</p>
+<div class="pub-links"><a href="https://doi.org/10.1007/s10479-026-07493-3">DOI</a><a href="https://rdcu.be/GW46WZrJXRUa">Read article</a></div>
+</article></section>
+<section id="education"><h2>Education</h2>
+<div class="record"><div><h3>KAIST, Seoul, South Korea</h3><p>M.S. in Management Engineering (Incoming)</p></div><span class="date">Spring 2027</span></div>
+<div class="record"><div><h3>Sejong University, Seoul, South Korea</h3><p>B.B.A. in Business Administration</p><p>B.E. in Data Science (Double Major)</p></div><span class="date">2023 – 2027 (expected)</span></div>
+</section>
+<section id="funding"><h2>Funding</h2>
+<div class="record"><div><h3>National Scholarship for Humanities (Inmun 100 Years Scholarship)</h3><p>Korea Student Aid Foundation</p></div><span class="date">2025 – 2026</span></div>
+<div class="record"><div><h3>Academic Excellence Scholarship (Ranked 1st)</h3><p>Sejong University</p></div><span class="date">2023 – 2024</span></div>
+</section>
+</main>
+<footer>© 2026 Myeong Seok Kang</footer>
 </body>
 </html>
