@@ -8,16 +8,13 @@
 <style>
 :root{--ink:#1f2937;--muted:#64748b;--accent:#23517b;--line:#e3e7ed;--paper:#fff;--max:960px}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:96px}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:4px}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:5px;border-radius:2px}
 header{border-bottom:1px solid var(--line)}
-.nav{max-width:var(--max);margin:auto;padding:20px 28px;display:flex;align-items:center;justify-content:space-between;gap:22px}
-.brand{font-weight:650;color:var(--ink);letter-spacing:-.015em;white-space:nowrap}
-nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-nav a{font-size:.88rem;color:#536174;font-weight:500;white-space:nowrap}
+.site-header{max-width:var(--max);margin:auto;padding:14px 28px;color:var(--muted);font-size:.87rem;font-weight:550;letter-spacing:.005em}
 main{max-width:var(--max);padding:0 28px;margin:auto}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:52px;align-items:start;padding:58px 0 46px}
 h1{margin:0 0 10px;font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.15;letter-spacing:-.045em;font-weight:650}
@@ -44,21 +41,19 @@ h2{font-size:1.38rem;letter-spacing:-.02em;font-weight:640;margin:0 0 18px;line-
 .skill-list dt{font-weight:620;color:var(--ink)}
 .skill-list dd{margin:0;color:var(--muted)}
 .record .award-paper{max-width:720px;margin-top:7px;line-height:1.55}
-.record .award-link{margin-top:7px;font-size:.9rem}
+.record .award-link{display:flex;flex-wrap:wrap;gap:5px 16px;margin-top:9px;font-size:.9rem}
 @media(max-width:540px){.skill-list{grid-template-columns:1fr;gap:2px}.skill-list dd+dt{margin-top:10px}}
 .date{font-size:.88rem;color:var(--muted);white-space:nowrap;text-align:right}
 footer{max-width:var(--max);padding:24px 28px 36px;margin:auto;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
 footer{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 16px}
 .footer-status{font-size:.76rem;color:#7b8795;margin-left:auto;text-align:right}
-@media(max-width:690px){.nav{padding:16px 20px;align-items:flex-start;flex-direction:column;gap:9px}nav{gap:12px 16px}nav a{font-size:.81rem}main{padding:0 20px}.hero{padding:36px 0;grid-template-columns:minmax(0,1fr) 112px;gap:20px;align-items:start}.portrait{width:112px}.intro{margin:17px 0}.record{gap:3px 16px}.date{font-size:.79rem}footer{padding-left:20px;padding-right:20px}}
+@media(max-width:690px){.site-header{padding:12px 20px}main{padding:0 20px}.hero{padding:36px 0;grid-template-columns:minmax(0,1fr) 112px;gap:20px;align-items:start}.portrait{width:112px}.intro{margin:17px 0}.record{gap:3px 16px}.date{font-size:.79rem}footer{padding-left:20px;padding-right:20px}}
 @media(max-width:540px){.hero{grid-template-columns:1fr}.portrait{grid-row:1;width:110px}.record{grid-template-columns:1fr}.date{text-align:left}.links{gap:7px 10px}.sep{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header><div class="nav"><a class="brand" href="#top">Myeong Seok Kang</a><nav aria-label="Main navigation">
-<a href="#publications">Publications</a><a href="#education">Education</a><a href="#awards">Awards</a><a href="#funding">Funding</a><a href="#skills">Skills</a>
-</nav></div></header>
+<header><div class="site-header">Academic Homepage</div></header>
 <main id="top">
 <div class="hero">
 <div>
@@ -88,7 +83,7 @@ footer{display:flex;justify-content:space-between;align-items:baseline;flex-wrap
 <div class="record"><div><h3>Sejong University, Seoul, South Korea</h3><p>B.B.A. in Business Administration</p><p>B.E. in Data Science (Double Major)</p></div><span class="date">2023 – 2027 (expected)</span></div>
 </section>
 <section id="awards"><h2>Awards</h2>
-<div class="record"><div><h3>2nd Prize, 2024 ISTANS Paper Competition</h3><p>Ministry of Trade, Industry and Energy &amp; KIET</p><p class="award-paper"><em>System Dynamics–Based Assessment of South Korea’s Semiconductor Supply Chain Stability: Focused on Inventory Management of IDMs in Response to External Risks</em></p><p class="award-link"><a href="istans-2024-paper.pdf">Paper (PDF)</a></p></div><span class="date">2024</span></div>
+<div class="record"><div><h3>Second Prize, 2024 ISTANS Paper Competition (Student Division)</h3><p>Ministry of Trade, Industry and Energy &amp; Korea Institute for Industrial Economics and Trade (KIET)</p><p class="award-paper"><em>System Dynamics–Based Assessment of South Korea’s Semiconductor Supply Chain Stability: Focused on Inventory Management of IDMs in Response to External Risks</em></p><p class="award-link"><a href="istans-2024-paper.pdf">Paper (PDF)</a><a href="https://istans.or.kr/kor/board/BoardDetail.html?menu_id=2008106&amp;board_class=BOARD02&amp;board_seq=1323" lang="en">Award announcement</a></p></div><span class="date">2024</span></div>
 </section>
 <section id="funding"><h2>Funding</h2>
 <div class="record"><div><h3>National Scholarship for Humanities and Social Sciences</h3><p>Korea Student Aid Foundation</p></div><span class="date">2025 – 2026</span></div>
