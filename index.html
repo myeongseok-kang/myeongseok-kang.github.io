@@ -17,7 +17,7 @@ header{border-bottom:1px solid var(--line)}
 .nav{max-width:var(--max);margin:auto;padding:20px 28px;display:flex;align-items:center;justify-content:space-between;gap:22px}
 .brand{font-weight:650;color:var(--ink);letter-spacing:-.015em;white-space:nowrap}
 nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-nav a{font-size:.88rem;color:#536174;font-weight:500}
+nav a{font-size:.88rem;color:#536174;font-weight:500;white-space:nowrap}
 main{max-width:var(--max);padding:0 28px;margin:auto}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:52px;align-items:start;padding:58px 0 46px}
 h1{margin:0 0 10px;font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.15;letter-spacing:-.045em;font-weight:650}
@@ -40,6 +40,12 @@ h2{font-size:1.38rem;letter-spacing:-.02em;font-weight:640;margin:0 0 18px;line-
 .record+.record{margin-top:10px}
 .record h3{font-size:1rem;font-weight:620;margin:0}
 .record p{margin:2px 0;color:var(--muted);font-size:.95rem}
+.skill-list{display:grid;grid-template-columns:135px minmax(0,1fr);gap:10px 20px;margin:0;padding:10px 0;font-size:.95rem;align-items:baseline}
+.skill-list dt{font-weight:620;color:var(--ink)}
+.skill-list dd{margin:0;color:var(--muted)}
+.record .award-paper{max-width:720px;margin-top:7px;line-height:1.55}
+.record .award-link{margin-top:7px;font-size:.9rem}
+@media(max-width:540px){.skill-list{grid-template-columns:1fr;gap:2px}.skill-list dd+dt{margin-top:10px}}
 .date{font-size:.88rem;color:var(--muted);white-space:nowrap;text-align:right}
 footer{max-width:var(--max);padding:24px 28px 36px;margin:auto;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
 @media(max-width:690px){.nav{padding:16px 20px;align-items:flex-start;flex-direction:column;gap:9px}nav{gap:12px 16px}nav a{font-size:.81rem}main{padding:0 20px}.hero{padding:36px 0;grid-template-columns:minmax(0,1fr) 112px;gap:20px;align-items:start}.portrait{width:112px}.intro{margin:17px 0}.record{gap:3px 16px}.date{font-size:.79rem}footer{padding-left:20px;padding-right:20px}}
@@ -49,7 +55,7 @@ footer{max-width:var(--max);padding:24px 28px 36px;margin:auto;color:var(--muted
 </head>
 <body>
 <header><div class="nav"><a class="brand" href="#top">Myeong Seok Kang</a><nav aria-label="Main navigation">
-<a href="#publications">Publications</a><a href="#education">Education</a><a href="#funding">Funding</a>
+<a href="#publications">Publications</a><a href="#education">Education</a><a href="#awards">Awards</a><a href="#funding">Funding</a><a href="#skills">Skills</a>
 </nav></div></header>
 <main id="top">
 <div class="hero">
@@ -79,9 +85,20 @@ footer{max-width:var(--max);padding:24px 28px 36px;margin:auto;color:var(--muted
 <div class="record"><div><h3>KAIST College of Business, Seoul, South Korea</h3><p>M.S. in Management Engineering (Incoming)</p></div><span class="date">Spring 2027</span></div>
 <div class="record"><div><h3>Sejong University, Seoul, South Korea</h3><p>B.B.A. in Business Administration</p><p>B.E. in Data Science (Double Major)</p></div><span class="date">2023 – 2027 (expected)</span></div>
 </section>
+<section id="awards"><h2>Awards</h2>
+<div class="record"><div><h3>2nd Prize, 10th Sejong University SW Coding Competition</h3><p>Sejong University</p></div><span class="date">2025</span></div>
+<div class="record"><div><h3>2nd Prize, 2024 ISTANS Paper Competition</h3><p>Ministry of Trade, Industry and Energy &amp; KIET</p><p class="award-paper"><em>System Dynamics–Based Assessment of South Korea’s Semiconductor Supply Chain Stability: Focused on Inventory Management of IDMs in Response to External Risks</em></p><p class="award-link"><a href="istans-2024-paper.pdf">Paper (PDF)</a></p></div><span class="date">2024</span></div>
+</section>
 <section id="funding"><h2>Funding</h2>
-<div class="record"><div><h3>National Scholarship for Humanities (Inmun 100 Years Scholarship)</h3><p>Korea Student Aid Foundation</p></div><span class="date">2025 – 2026</span></div>
+<div class="record"><div><h3>National Scholarship for Humanities</h3><p>Korea Student Aid Foundation</p></div><span class="date">2025 – 2026</span></div>
 <div class="record"><div><h3>Academic Excellence Scholarship</h3><p>Sejong University</p></div><span class="date">2023 – 2024</span></div>
+</section>
+<section id="skills"><h2>Skills</h2>
+<dl class="skill-list">
+<dt>Methodology</dt><dd>Mixed-Integer Programming, Stochastic Programming, System Dynamics</dd>
+<dt>Software</dt><dd>IBM ILOG CPLEX, AnyLogic</dd>
+<dt>Programming</dt><dd>Python, C</dd>
+</dl>
 </section>
 </main>
 <footer>© 2026 Myeong Seok Kang</footer>
