@@ -19,11 +19,12 @@ header{border-bottom:1px solid var(--line)}
 nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
 nav a{font-size:.88rem;color:#536174;font-weight:500}
 main{max-width:var(--max);padding:0 28px;margin:auto}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:52px;align-items:center;padding:58px 0 46px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:52px;align-items:start;padding:58px 0 46px}
 h1{margin:0 0 10px;font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.15;letter-spacing:-.045em;font-weight:650}
 .affiliation{margin:0;color:var(--muted);line-height:1.6}
 .affiliation strong{font-weight:600;color:#38495b}
 .intro{margin:23px 0 20px;max-width:620px}
+.intro p{margin:0}.intro p+p{margin-top:14px}
 .links{display:flex;flex-wrap:wrap;gap:9px 17px;font-size:.91rem;align-items:center}
 .links a{font-weight:550}
 .sep{color:#b9c2cf}
@@ -45,7 +46,7 @@ h2{font-size:1.38rem;letter-spacing:-.02em;font-weight:640;margin:0 0 18px;line-
 .date{font-size:.88rem;color:var(--muted);white-space:nowrap;text-align:right}
 footer{max-width:var(--max);padding:24px 28px 36px;margin:auto;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
 @media(max-width:690px){.nav{padding:16px 20px;align-items:flex-start;flex-direction:column;gap:9px}nav{gap:12px 16px}nav a{font-size:.81rem}main{padding:0 20px}.hero{padding:36px 0;grid-template-columns:minmax(0,1fr) 112px;gap:20px;align-items:start}.portrait{width:112px}.intro{margin:17px 0}.record{gap:3px 16px}.date{font-size:.79rem}footer{padding-left:20px;padding-right:20px}}
-@media(max-width:420px){.hero{grid-template-columns:1fr}.portrait{grid-row:1;width:110px}.record{grid-template-columns:1fr}.date{text-align:left}.links{gap:7px 10px}.sep{display:none}}
+@media(max-width:540px){.hero{grid-template-columns:1fr}.portrait{grid-row:1;width:110px}.record{grid-template-columns:1fr}.date{text-align:left}.links{gap:7px 10px}.sep{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -58,7 +59,10 @@ footer{max-width:var(--max);padding:24px 28px 36px;margin:auto;color:var(--muted
 <div>
 <h1>Myeong Seok Kang</h1>
 <p class="affiliation"><strong>Incoming M.S. Student in Management Engineering</strong><br>KAIST College of Business</p>
-<p class="intro">My research interests lie in supply chain management, decision-making under uncertainty, and operations research.</p>
+<div class="intro">
+<p>I am an incoming M.S. student in <strong>Management Engineering</strong> at KAIST College of Business. My research interests lie in decision-making under uncertainty in operations management, with my previous research focusing on the semiconductor industry. I double-majored in Business Administration and Data Science at Sejong University.</p>
+<p>If you are interested in my research or potential research collaborations, please feel free to reach out.</p>
+</div>
 <div class="hero-research"><h2>Research Interests</h2>
 <ul class="interests"><li>Supply Chain Management</li><li>Decision-Making under Uncertainty</li><li>Operations Research</li></ul>
 </div>
